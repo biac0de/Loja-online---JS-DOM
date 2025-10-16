@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home - Online</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="topnav">
+    <div class="brand">Home - Loja online</div>
+    <div class="menu">
+      <a href="home.html">Home</a>
+      <a href="admin.html">Admin</a>
+      <a id="logoutLink" href="#">Logout</a>
+    </div>
+    <div id="greeting" class="greeting"></div>
+  </nav>
+
+  <main class="container">
+    <h2>Produtos</h2>
+    <div id="products" class="grid"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">X</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+<script src="js/auth.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

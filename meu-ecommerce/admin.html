@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Loja Online</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="topnav">
+    <div class="brand">Home - Loja Online</div>
+    <div class="menu">
+      <a href="home.html">Home</a>
+      <a href="admin.html">Admin</a>
+      <a id="logoutLink" href="#">Logout</a>
+    </div>
+    <div id="greeting" class="greeting"></div>
+  </nav>
+
+  <main class="container">
+    <h2>Gerenciamento de Produtos</h2>
+    <button id="btnAdd" class="btn">Adicionar Novo Produto</button>
+    <table id="productsTable" class="table">
+      <thead><tr><th>ID</th><th>Título</th><th>Preço</th><th>Ações</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <!-- Modal Form -->
+  <div id="formModal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="formClose" class="modal-close">X</button>
+      <h3 id="formTitle">Novo produto</h3>
+      <form id="productForm">
+        <input type="hidden" id="productId" />
+        <label>Título<input id="title" required /></label>
+        <label>Preço<input id="price" type="number" step="0.01" required /></label>
+        <label>Descrição<textarea id="description" rows="4"></textarea></label>
+        <label>Imagem (URL)<input id="image" /></label>
+        <label>Categoria<input id="category" /></label>
+        <button type="submit" class="btn">Salvar</button>
+      </form>
+    </div>
+  </div>
+
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
